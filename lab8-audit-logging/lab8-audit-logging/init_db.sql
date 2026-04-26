@@ -1,0 +1,1 @@
+CREATE DATABASE lab8_audit;
